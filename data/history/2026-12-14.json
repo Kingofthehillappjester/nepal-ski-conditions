@@ -1,0 +1,74 @@
+{
+ "annapurna-sanctuary": {
+  "date": "2026-12-14",
+  "base_snow": 0.0,
+  "top_snow": 0.0,
+  "base_min": -24.7,
+  "base_max": -12.8,
+  "top_min": -32.3,
+  "top_max": -23.7
+ },
+ "thorong-la": {
+  "date": "2026-12-14",
+  "base_snow": 0.0,
+  "top_snow": 0.3,
+  "base_min": -22.5,
+  "base_max": -6.6,
+  "top_min": -35.4,
+  "top_max": -21.8
+ },
+ "langtang": {
+  "date": "2026-12-14",
+  "base_snow": 0.4,
+  "top_snow": 0.6,
+  "base_min": -22.3,
+  "base_max": -6.2,
+  "top_min": -37.0,
+  "top_max": -23.6
+ },
+ "mera-peak": {
+  "date": "2026-12-14",
+  "base_snow": 1.2,
+  "top_snow": 1.0,
+  "base_min": -26.6,
+  "base_max": -16.3,
+  "top_min": -35.3,
+  "top_max": -23.6
+ },
+ "island-peak": {
+  "date": "2026-12-14",
+  "base_snow": 0.2,
+  "top_snow": 0.0,
+  "base_min": -25.0,
+  "base_max": -11.8,
+  "top_min": -38.3,
+  "top_max": -24.0
+ },
+ "himlung-himal": {
+  "date": "2026-12-14",
+  "base_snow": 1.1,
+  "top_snow": 0.3,
+  "base_min": -25.7,
+  "base_max": -14.3,
+  "top_min": -38.3,
+  "top_max": -30.4
+ },
+ "putha-hiunchuli": {
+  "date": "2026-12-14",
+  "base_snow": 0.0,
+  "top_snow": 0.0,
+  "base_min": -28.6,
+  "base_max": -17.8,
+  "top_min": -43.8,
+  "top_max": -33.0
+ },
+ "kalinchowk": {
+  "date": "2026-12-14",
+  "base_snow": 0.0,
+  "top_snow": 0.0,
+  "base_min": -13.1,
+  "base_max": 1.0,
+  "top_min": -14.2,
+  "top_max": -1.4
+ }
+}
